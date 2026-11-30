@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = 
 
-CXX_FLAGS = -std=gnu++17 -O3 -Wall -Wextra -Wpedantic
+CXX_FLAGS = -std=gnu++17 -O3 -march=native -mtune=native -flto -DNDEBUG -Wall -Wextra -Wpedantic
 

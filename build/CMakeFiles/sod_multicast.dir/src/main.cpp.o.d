@@ -1,7 +1,7 @@
 CMakeFiles/sod_multicast.dir/src/main.cpp.o: \
- /home/krechet/home/institute/institute_file_git/instrument_sredstv/work_sod/src/main.cpp \
+ /home/krechet/home/institute/institute_file_git/instrument_sredstv/sod/src/main.cpp \
  /usr/include/stdc-predef.h \
- /home/krechet/home/institute/institute_file_git/instrument_sredstv/work_sod/src/config.hpp \
+ /home/krechet/home/institute/institute_file_git/instrument_sredstv/sod/src/config.hpp \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -124,7 +124,7 @@ CMakeFiles/sod_multicast.dir/src/main.cpp.o: \
  /usr/include/c++/13/bits/memory_resource.h /usr/include/c++/13/cstddef \
  /usr/include/c++/13/bits/uses_allocator.h \
  /usr/include/c++/13/bits/uses_allocator_args.h /usr/include/c++/13/tuple \
- /home/krechet/home/institute/institute_file_git/instrument_sredstv/work_sod/src/network.hpp \
+ /home/krechet/home/institute/institute_file_git/instrument_sredstv/sod/src/network.hpp \
  /usr/include/c++/13/cstdint \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
@@ -133,7 +133,7 @@ CMakeFiles/sod_multicast.dir/src/main.cpp.o: \
  /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc \
- /home/krechet/home/institute/institute_file_git/instrument_sredstv/work_sod/src/discovery.hpp \
+ /home/krechet/home/institute/institute_file_git/instrument_sredstv/sod/src/discovery.hpp \
  /usr/include/c++/13/atomic /usr/include/c++/13/bits/atomic_base.h \
  /usr/include/c++/13/bits/atomic_lockfree_defines.h \
  /usr/include/c++/13/map /usr/include/c++/13/bits/stl_tree.h \
@@ -219,6 +219,13 @@ CMakeFiles/sod_multicast.dir/src/main.cpp.o: \
  /usr/include/c++/13/bits/random.h \
  /usr/include/c++/13/bits/uniform_int_dist.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/opt_random.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/pmmintrin.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/emmintrin.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/xmmintrin.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/mmintrin.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/mm_malloc.h \
+ /usr/include/c++/13/stdlib.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/mwaitintrin.h \
  /usr/include/c++/13/bits/random.tcc /usr/include/c++/13/numeric \
  /usr/include/c++/13/bits/stl_numeric.h \
  /usr/include/c++/13/pstl/glue_numeric_defs.h \
