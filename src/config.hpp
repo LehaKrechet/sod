@@ -26,6 +26,7 @@ struct Config {
     int graph_refresh_ms = 100;
 
     bool terminal_graph = true;
+    bool create_csv = false;
     int cpu_affinity = -1; // -1: не закреплять поток
     int realtime_priority = 0; // 0: обычный планировщик, 1..99: SCHED_FIFO
     bool lock_memory = false;
