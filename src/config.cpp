@@ -71,6 +71,7 @@ Config load_config(const std::string& path) {
             else if (key == "graph_width") config.graph_width = std::stoi(value);
             else if (key == "graph_refresh_ms") config.graph_refresh_ms = std::stoi(value);
             else if (key == "terminal_graph") config.terminal_graph = (value == "true" || value == "1");
+            else if (key == "create_csv") config.create_csv = (value == "true" || value == "1");
             else if (key == "cpu_affinity") config.cpu_affinity = std::stoi(value);
             else if (key == "realtime_priority") config.realtime_priority = std::stoi(value);
             else if (key == "lock_memory") config.lock_memory = (value == "true" || value == "1");
